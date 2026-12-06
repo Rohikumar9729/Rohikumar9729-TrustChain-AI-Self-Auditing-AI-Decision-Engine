@@ -1,0 +1,15 @@
+export const ENTITY_NAMES = [
+  "AuditEvent",
+  "CalibrationModel",
+  "Case",
+  "Claim",
+  "Conflict",
+  "Decision",
+  "DriftEvent",
+  "ErrorAttribution",
+  "HumanReview",
+  "Outcome",
+  "Policy",
+  "Simulation",
+  "Source",
+];
