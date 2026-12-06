@@ -2,7 +2,7 @@ import { Link, useLocation } from "@tanstack/react-router";
 import { cn } from "@/lib/utils";
 import { NAV_ITEMS } from "@/lib/nav";
 
-export default function SidebarNav({ horizontal = false }) {
+export default function SidebarNav({ horizontal = true }) {
   const { pathname } = useLocation();
 
   return (
