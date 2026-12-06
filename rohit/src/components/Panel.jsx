@@ -7,7 +7,7 @@ export default function Panel({ title, hint, action, children, className, dense 
         <header className="flex items-center justify-between gap-3 border-b border-border px-4 py-3 sm:px-5">
           <div className="min-w-0">
             <div className="tc-label">{title}</div>
-            {hint && <div className="mt-1 truncate text-[11.5px] text-muted-foreground">{hint}</div>}
+            {hint && <div className="mt-1.5 truncate text-[11.5px] text-muted-foreground">{hint}</div>}
           </div>
           {action}
         </header>
