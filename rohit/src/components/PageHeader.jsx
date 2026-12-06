@@ -11,7 +11,7 @@ export default function PageHeader({ eyebrow, title, description, actions, image
           {description && (
             <p className="mt-4 max-w-xl text-[13.5px] leading-relaxed text-muted-foreground">{description}</p>
           )}
-          {actions && <div className="mt-6 flex flex-wrap items-center gap-2">{actions}</div>}
+          {actions && <div className="mt-6 flex flex-wrap items-center gap-2.1">{actions}</div>}
         </div>
         {image && (
           <div className="relative hidden border-l border-border lg:block">
