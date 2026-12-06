@@ -9,7 +9,7 @@ export function Loading({ label = "Loading" }) {
   );
 }
 
-export function Empty({ title, hint, action }) {
+export function Empty({ title, , action }) {
   return (
     <div className="rounded-sm border border-dashed border-border px-4 py-10 text-center">
       <div className="tc-display text-[17px] text-foreground">{title}</div>
