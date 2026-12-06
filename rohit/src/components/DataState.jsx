@@ -22,7 +22,7 @@ export function Empty({ title, hint, action }) {
 export function ErrorNote({ error }) {
   if (!error) return null;
   return (
-    <div className="rounded-sm border border-bad-line bg-bad-soft px-3 py-2 text-[11.5px] text-bad">
+    <div className="rounded-sm border border-bad-line bg-bad-soft px-3.5 py-2.5 text-[11.5px] text-bad">
       {String(error.message || error)}
     </div>
   );
