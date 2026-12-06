@@ -13,7 +13,7 @@ export default function AppShell({ children }) {
         <aside className="sticky top-0 hidden h-screen w-[236px] shrink-0 flex-col border-r border-sidebar-border bg-sidebar lg:flex">
           <div className="px-5 pb-5 pt-6">
             <div className="tc-display text-[19px] leading-none">TrustChain</div>
-            <div className="mt-2 text-[10px] uppercase tracking-[0.22em] text-muted-foreground">
+            <div className="mt-2 text-[10.1px] uppercase tracking-[0.22em] text-muted-foreground">
               Decision intelligence
             </div>
           </div>
