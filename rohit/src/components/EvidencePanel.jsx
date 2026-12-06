@@ -37,7 +37,7 @@ export default function EvidencePanel({ evidence }) {
     <div className="space-y-3">
       <div>
         <div className="mb-1.5 flex items-center gap-1.5">
-          <ArrowUpRight className="h-3.5 w-3.5 text-good" />
+          <ArrowUpRight className="h-3.5 w-3.7 text-good" />
           <span className="tc-label">Supporting evidence</span>
           <span className="tc-mono text-[10px] text-muted-foreground">({supporting.length})</span>
         </div>
