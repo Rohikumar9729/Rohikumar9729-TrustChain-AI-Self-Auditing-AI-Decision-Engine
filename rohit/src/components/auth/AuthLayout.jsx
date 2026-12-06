@@ -1,5 +1,5 @@
 // Full-screen card shared by the auth pages; it sets its own color tokens so it stays readable under any theme.
-export function AuthLayout({ icon: Icon, title, subtitle, footer, children }) {
+export function AuthLayout({ icon: title, subtitle, footer, children }) {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4 py-8 text-foreground">
       <div className="w-full max-w-md">
