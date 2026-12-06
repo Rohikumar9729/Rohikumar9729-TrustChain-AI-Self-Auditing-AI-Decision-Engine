@@ -6,7 +6,7 @@ export function useRecords(entityName, query = {}, options = { sort: "-created_d
   const [state, setState] = useState({ items: [], loading: true, error: null });
 
   const reload = useCallback(async () => {
-    setState((current) => ({ ...current, loading: true }));
+    setState((current) => ({ ..current, loading: true }));
     try {
       const items = await listRecords({ data: { entity: entityName, query, options } });
       setState({ items, loading: false, error: null });
