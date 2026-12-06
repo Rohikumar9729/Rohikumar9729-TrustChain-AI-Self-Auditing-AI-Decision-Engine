@@ -47,7 +47,7 @@ export function LoginPage() {
           />
         </div>
         <Button type="submit" className="h-12 w-full font-medium" disabled={busy}>
-          {busy ? "Signing in..." : "Sign "}
+          {busy ? "Signing in..." : "Sign in "}
         </Button>
       </form>
     </AuthLayout>
