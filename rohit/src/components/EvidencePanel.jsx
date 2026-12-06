@@ -34,7 +34,7 @@ export default function EvidencePanel({ evidence }) {
   const { supporting = [], contradicting = [], excluded = [] } = evidence;
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-3">
       <div>
         <div className="mb-1.5 flex items-center gap-1.5">
           <ArrowUpRight className="h-3.5 w-3.5 text-good" />
